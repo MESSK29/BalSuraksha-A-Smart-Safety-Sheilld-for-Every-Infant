@@ -1,0 +1,21 @@
+﻿Available Groq Models:
+- meta-llama/llama-prompt-guard-2-86m
+- llama-3.1-8b-instant
+- openai/gpt-oss-120b
+- qwen/qwen3-32b
+- groq/compound
+- moonshotai/kimi-k2-instruct
+- allam-2-7b
+- canopylabs/orpheus-arabic-saudi
+- groq/compound-mini
+- whisper-large-v3
+- meta-llama/llama-guard-4-12b
+- meta-llama/llama-4-maverick-17b-128e-instruct
+- moonshotai/kimi-k2-instruct-0905
+- meta-llama/llama-prompt-guard-2-22m
+- llama-3.3-70b-versatile
+- meta-llama/llama-4-scout-17b-16e-instruct
+- openai/gpt-oss-safeguard-20b
+- whisper-large-v3-turbo
+- canopylabs/orpheus-v1-english
+- openai/gpt-oss-20b
